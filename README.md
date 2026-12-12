@@ -5,7 +5,7 @@
 
 ## المتطلبات
 
-- Python 3.9 أو أحدث مع Tkinter. على بعض توزيعات لينكس تحتاج أيضاً إلى حزمة `python3-tk`.
+- Python 3.11 أو أحدث مع Tkinter. على بعض توزيعات لينكس تحتاج أيضاً إلى حزمة `python3-tk`.
 - تثبيت [FFmpeg](https://ffmpeg.org/download.html)، بحيث يكون الأمران `ffmpeg` و`ffprobe` متاحين في PATH. أعد فتح الطرفية بعد التثبيت.
 
 ## التشغيل
